@@ -6,7 +6,7 @@
         <div class="flex justify-between items-center">
             <div>
                 <h1 class="text-2xl font-bold text-gray-800">Dashboard Wali Kelas</h1>
-                <p class="text-sm text-gray-500">Ringkasan kondisi kelas hari ini, {{ date('d F Y') }}</p>
+                <p class="text-sm text-gray-500">Ringkasan kondisi kelas hari ini{{ date('d F Y') }}</p>
             </div>
             <div class="flex gap-2">
                 <a href="{{ route('jurnal.index') }}"
